@@ -1,0 +1,218 @@
+[
+  {
+    "id": "visa-japan-1",
+    "country": "Japan",
+    "topic": "Visa-free stay",
+    "text": "Japan's Ministry of Foreign Affairs lists the United States among the 74 countries and regions with which Japan has reciprocal visa exemption arrangements for short-term stay. For US citizens, the period of stay granted with landing permission is 90 days (only Indonesia and Thailand get 15 days, and Brunei and Qatar 30 days). The MOFA page is dated September 1, 2025.",
+    "source_title": "Exemption of Visa (Short-Term Stay) | Ministry of Foreign Affairs of Japan",
+    "source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "checked": "2026-11-30"
+  },
+  {
+    "id": "visa-japan-2",
+    "country": "Japan",
+    "topic": "Visa vs. landing permission",
+    "text": "Japan's MOFA explains that a visa is only one of the requirements for entering Japan under the Immigration Control and Refugee Recognition Act and does not guarantee entry. 'Landing permission' is granted by an immigration officer at the port of entry when a foreigner meets the entry requirements, and the 'status of residence' on it shows what activities are permitted in Japan. For US citizens who are visa-exempt, the 90-day short stay is granted through this landing permission at arrival.",
+    "source_title": "VISA | Ministry of Foreign Affairs of Japan",
+    "source_url": "https://www.mofa.go.jp/j_info/visit/visa/index.html",
+    "checked": "2026-11-30"
+  },
+  {
+    "id": "visa-japan-3",
+    "country": "Japan",
+    "topic": "Where to apply if a visa is needed",
+    "text": "If a US citizen needs a Japanese visa (for example, for a purpose or length of stay outside the visa exemption), MOFA says visas are issued at Japan's Embassy, Consulates-General or Consular Offices abroad and cannot be obtained on arrival or while staying in Japan. MOFA directs applicants to the website of the Japanese diplomatic mission with jurisdiction over their place of residence. MOFA also runs a JAPAN eVISA system for online visa applications.",
+    "source_title": "VISA | Ministry of Foreign Affairs of Japan",
+    "source_url": "https://www.mofa.go.jp/j_info/visit/visa/index.html",
+    "checked": "2026-11-30"
+  },
+  {
+    "id": "visa-japan-4",
+    "country": "Japan",
+    "topic": "Passport types and ePassport notes",
+    "text": "Japan's MOFA visa-exemption page defines a Machine-Readable Passport (MRP) under ICAO standards as one whose identity page can be read by computer, and an ICAO-compliant ePassport as one with an IC chip storing biometric data and the ePassport symbol on the cover. The ePassport-only conditions on that page (Notes 1-11) apply to specific other nationalities; the United States entry in the table carries no such note for US citizens.",
+    "source_title": "Exemption of Visa (Short-Term Stay) | Ministry of Foreign Affairs of Japan",
+    "source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+    "checked": "2026-11-30"
+  },
+  {
+    "id": "visa-uk-1",
+    "country": "United Kingdom",
+    "topic": "ETA or visa needed?",
+    "text": "GOV.UK's 'Check if you need a UK visa' tool says a US citizen coming for tourism or to visit family and friends must apply for either an electronic travel authorisation (ETA) or a Standard Visitor visa. It suggests a Standard Visitor visa may be the better option for someone with a criminal record or who has previously been refused entry to the UK. Tourists cannot do paid or unpaid work for a UK company, claim public funds, live in the UK through frequent or successive visits, or marry or register a civil partnership.",
+    "source_title": "Check if you need a UK visa: Information based on your answers - GOV.UK",
+    "source_url": "https://www.gov.uk/check-uk-visa/y/usa/no/tourism",
+    "checked": "2026-11-30"
+  },
+  {
+    "id": "visa-uk-2",
+    "country": "United Kingdom",
+    "topic": "ETA cost and stay length",
+    "text": "GOV.UK says a UK electronic travel authorisation (ETA) lets you travel to the UK, Jersey, Guernsey or the Isle of Man for up to 6 months, for tourism, visiting family or certain other reasons. An ETA costs £20, and visitors from the USA usually need an ETA rather than a visa. Every traveller needs their own ETA, including babies and children, and you also need one if you pass through UK border control while transiting 'landside'. An ETA does not guarantee entry.",
+    "source_title": "Get an electronic travel authorisation (ETA) to visit the UK: Overview - GOV.UK",
+    "source_url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta",
+    "checked": "2026-11-30"
+  },
+  {
+    "id": "visa-uk-3",
+    "country": "United Kingdom",
+    "topic": "How to apply for an ETA",
+    "text": "US citizens apply for a UK ETA online or through the UK ETA app; it costs £20 and cannot be refunded after you apply. You need the passport you will travel with, an email address, and a credit card, debit card, Apple Pay or Google Pay, plus a photo of your face. A decision usually arrives by email within a day but can take up to 3 working days, and you must wait for the confirmation email before travelling. The ETA lasts 2 years or until the passport expires, whichever is sooner, and allows unlimited trips.",
+    "source_title": "Get an electronic travel authorisation (ETA) to visit the UK: Apply for an ETA - GOV.UK",
+    "source_url": "https://www.gov.uk/eta/apply",
+    "checked": "2026-11-30"
+  },
+  {
+    "id": "visa-uk-4",
+    "country": "United Kingdom",
+    "topic": "Passport validity and border checks",
+    "text": "GOV.UK says a US citizen visiting the UK as a tourist must show a valid passport at the UK border, and the passport should be valid for the whole of the stay. Border officers may also ask you to prove you are visiting for tourism, can support yourself during the trip, have arranged accommodation, can pay for your return or onward journey, and will leave the UK at the end of the visit.",
+    "source_title": "Check if you need a UK visa: Information based on your answers - GOV.UK",
+    "source_url": "https://www.gov.uk/check-uk-visa/y/usa/no/tourism",
+    "checked": "2026-11-30"
+  },
+  {
+    "id": "visa-uk-5",
+    "country": "United Kingdom",
+    "topic": "Standard Visitor rules",
+    "text": "GOV.UK says you can visit the UK as a Standard Visitor for tourism, business, study (courses up to 6 months) and other permitted activities, and can usually stay up to 6 months. Permitted activities include holidays, seeing family or friends, volunteering up to 30 days with a registered charity, and transit. US citizens visiting under these rules use an ETA unless they choose or need a Standard Visitor visa.",
+    "source_title": "Visit the UK as a Standard Visitor - GOV.UK",
+    "source_url": "https://www.gov.uk/standard-visitor",
+    "checked": "2026-11-30"
+  },
+  {
+    "id": "visa-schengen-1",
+    "country": "Schengen area",
+    "topic": "ETIAS: requirement for US citizens",
+    "text": "The official EU ETIAS website lists the United States among the visa-exempt countries whose nationals will need an ETIAS travel authorisation to visit 30 European countries. However, the same page states that ETIAS is currently not in operation and no applications are being collected. The EU says it will announce the specific start date several months before launch, so US citizens do not need ETIAS for Schengen trips yet.",
+    "source_title": "Who should apply - ETIAS",
+    "source_url": "https://travel-europe.europa.eu/etias/about-etias/who-should-apply",
+    "checked": "2026-11-30"
+  },
+  {
+    "id": "visa-schengen-2",
+    "country": "Schengen area",
+    "topic": "ETIAS fee and process",
+    "text": "According to the official EU ETIAS website, once ETIAS launches, US citizens will apply via the official ETIAS website or mobile app with their travel document and a payment card. The application fee will be EUR 20; applicants under 18 or over 70 are exempt from paying, as are qualifying family members of EU nationals. ETIAS is not yet operating, so no application can be made today.",
+    "source_title": "What you need to apply - ETIAS",
+    "source_url": "https://travel-europe.europa.eu/etias/how-to-apply/what-you-need-to-apply",
+    "checked": "2026-11-30"
+  },
+  {
+    "id": "visa-schengen-3",
+    "country": "Schengen area",
+    "topic": "Passport validity",
+    "text": "The official EU ETIAS website says a US citizen's travel document should not expire in less than three months and should not be older than 10 years. It must be a valid travel document to which a visa may be affixed, and documents that do not meet international standards may be rejected or cause problems when the carrier checks the authorisation before boarding.",
+    "source_title": "What you need to apply - ETIAS",
+    "source_url": "https://travel-europe.europa.eu/etias/how-to-apply/what-you-need-to-apply",
+    "checked": "2026-11-30"
+  },
+  {
+    "id": "visa-schengen-4",
+    "country": "Schengen area",
+    "topic": "How long you can stay (90/180 rule)",
+    "text": "The European Commission says visitors to any country in the Schengen Area are usually allowed to stay a maximum of 90 days within any 180-day period, known as a 'short stay'. US citizens should count back 180 days from each day of the stay and make sure the total does not exceed 90; the Commission offers an official short-stay calculator for this. The Schengen Area has 29 countries: 25 EU member states plus Iceland, Norway, Switzerland and Liechtenstein; Cyprus and Ireland are not part of it.",
+    "source_title": "Short-stay calculator - Migration and Home Affairs, European Commission",
+    "source_url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/short-stay-calculator_en",
+    "checked": "2026-11-30"
+  },
+  {
+    "id": "visa-schengen-5",
+    "country": "Schengen area",
+    "topic": "Entry/Exit System (EES) status",
+    "text": "The European Commission says the Entry/Exit System (EES) registers non-EU nationals, including US citizens, travelling for a short stay each time they cross the external borders of the 29 European countries using it. It records name, travel document data, fingerprints, facial images and the date and place of entry and exit. Operations started progressively on 12 October 2025, and the system became fully operational on 10 April 2026, replacing passport stamping.",
+    "source_title": "Entry/Exit System (EES) - Migration and Home Affairs, European Commission",
+    "source_url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/entry-exit-system_en",
+    "checked": "2026-11-30"
+  },
+  {
+    "id": "visa-schengen-6",
+    "country": "Schengen area",
+    "topic": "What happens at the border under EES",
+    "text": "The official EU EES website says that the first time a US citizen crosses a border since EES started, they must provide personal data, and officers will take a facial photo and/or scan fingerprints, recorded in a digital file. Passports are no longer stamped. The process can be faster if you pre-register data at self-service equipment or through a mobile app where the country offers one.",
+    "source_title": "How does the EES work? - EES",
+    "source_url": "https://travel-europe.europa.eu/ees/ltr/how-does-the-ees-work",
+    "checked": "2026-11-30"
+  },
+  {
+    "id": "visa-india-1",
+    "country": "India",
+    "topic": "Visa needed? e-Visa eligibility",
+    "text": "US citizens need a visa to visit India, and the USA is on the list of countries eligible for India's e-Visa on the official Indian Visa Online site. e-Visa categories are: e-Tourist, e-Business, e-Medical, e-Medical Attendant, e-Student, e-Family, e-Transit, e-Miscellaneous and e-Production Investment. The e-Visa is non-extendable and non-convertible.",
+    "source_title": "e-Visa - Indian Visa Online (Government of India)",
+    "source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "checked": "2026-11-30"
+  },
+  {
+    "id": "visa-india-2",
+    "country": "India",
+    "topic": "e-Tourist Visa types and stay",
+    "text": "India's official e-Visa site lists three e-Tourist Visa options for eligible travellers such as US citizens: a one-month (30-day) e-Tourist Visa with multiple entry that is non-extendable and non-convertible; a one-year (365-day) e-Tourist Visa; and a five-year e-Tourist Visa, both multiple entry and valid from the date the ETA is granted. With the 1-year and 5-year e-Tourist Visas, the total stay in India in one calendar year must not exceed 180 days.",
+    "source_title": "e-Visa - Indian Visa Online (Government of India)",
+    "source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "checked": "2026-11-30"
+  },
+  {
+    "id": "visa-india-3",
+    "country": "India",
+    "topic": "e-Tourist Visa fee",
+    "text": "India's official e-Tourist Visa fee table lists these fees for citizens of the United States of America: US$10 for a 30-day e-Tourist Visa from April to June, US$25 for a 30-day e-Tourist Visa from July to March, US$40 for a 1-year e-Tourist Visa, and US$160 for a 5-year e-Tourist Visa. The e-Visa site adds that a 3% bank transaction charge is added and that the fee is non-refundable whether the ETA is granted or rejected.",
+    "source_title": "Country/Territory Wise e-Tourist Visa Fee (PDF) - Indian Visa Online",
+    "source_url": "https://indianvisaonline.gov.in/evisa/images/Etourist_fee_final.pdf",
+    "checked": "2026-11-30"
+  },
+  {
+    "id": "visa-india-4",
+    "country": "India",
+    "topic": "Passport validity and blank pages",
+    "text": "India's official e-Visa site says a US citizen's passport should have at least six months validity at the time of applying for the e-Visa, and at least two blank pages for stamping by the Immigration Officer. Travellers should also have a return or onward ticket and enough money for their stay. Applicants should carry a copy of the Electronic Travel Authorization (ETA) and confirm its status shows 'GRANTED' before travelling.",
+    "source_title": "e-Visa - Indian Visa Online (Government of India)",
+    "source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "checked": "2026-11-30"
+  },
+  {
+    "id": "visa-india-5",
+    "country": "India",
+    "topic": "When to apply and where you can enter",
+    "text": "India's official e-Visa site says e-Tourist and e-Business applicants, including US citizens, may apply online at least 4 days before arrival, and the fee must be paid at least 4 days before travel. e-Visa holders must arrive at one of 33 designated airports (including Delhi, Mumbai, Bengaluru, Chennai, Kolkata, Hyderabad and Goa) or 19 designated seaports, and cannot enter by land border. They may depart from any Indian Immigration Check Post.",
+    "source_title": "e-Visa - Indian Visa Online (Government of India)",
+    "source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+    "checked": "2026-11-30"
+  },
+  {
+    "id": "visa-australia-1",
+    "country": "Australia",
+    "topic": "Visa needed? ETA (subclass 601)",
+    "text": "US citizens visiting Australia need a visa; the United States of America is on the list of passports eligible for the Electronic Travel Authority (ETA, subclass 601) on the Department of Home Affairs website. The ETA lets you visit family or friends, cruise or have a holiday, and do some business visitor activities. You must apply from outside Australia and be outside Australia when it is granted.",
+    "source_title": "Electronic Travel Authority (subclass 601) - Department of Home Affairs, Australia",
+    "source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "checked": "2026-11-30"
+  },
+  {
+    "id": "visa-australia-2",
+    "country": "Australia",
+    "topic": "How long you can stay",
+    "text": "According to Australia's Department of Home Affairs, the ETA (subclass 601) is valid for 12 months, or for the period your passport is valid, whichever is shorter. It is a multiple-entry visa, and US citizens can stay up to 3 months after each entry.",
+    "source_title": "Electronic Travel Authority (subclass 601) - Department of Home Affairs, Australia",
+    "source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "checked": "2026-11-30"
+  },
+  {
+    "id": "visa-australia-3",
+    "country": "Australia",
+    "topic": "Cost and how to apply (Australian ETA app)",
+    "text": "US citizens apply for an Australian ETA through the Australian ETA app, downloaded for free from the Apple App Store or Google Play. There is no Visa Application Charge, but there is an AUD20 service charge to use the app. You need a mobile device with a camera to photograph your face and passport data page, a valid email address and a payment method. Each family member must submit a separate application; in most cases the result is given immediately, and Home Affairs suggests not making travel arrangements until the ETA is granted.",
+    "source_title": "Electronic Travel Authority (subclass 601) - Department of Home Affairs, Australia",
+    "source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "checked": "2026-11-30"
+  },
+  {
+    "id": "visa-australia-4",
+    "country": "Australia",
+    "topic": "Passport link",
+    "text": "Australia's Department of Home Affairs says the ETA is digitally linked to the passport used to apply, and no visa label is placed in the passport. US citizens must enter Australia using that same passport. If the passport expires or you get a new one, the ETA ceases and you must apply for a new ETA.",
+    "source_title": "Electronic Travel Authority (subclass 601) - Department of Home Affairs, Australia",
+    "source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "checked": "2026-11-30"
+  }
+]

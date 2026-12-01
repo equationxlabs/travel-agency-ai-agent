@@ -1,0 +1,376 @@
+{
+ "_note": "SAMPLE DATA. Fictional supplier, packages and bookings for the Harbor & Pine Travel demo. Not real inventory or prices.",
+ "supplier": "Sample Supplier (fictional)",
+ "packages": [
+  {
+   "package_id": "PKG-JP-01",
+   "country": "Japan",
+   "name": "Tokyo & Kyoto Highlights",
+   "places": "Tokyo, Hakone, Kyoto",
+   "nights": 8,
+   "price_per_person_usd": 2890,
+   "includes": "hotels, daily breakfast, listed tours, airport transfers; international flights not included",
+   "departures": [
+    {
+     "date": "2027-03-20",
+     "seats_left": 4
+    },
+    {
+     "date": "2027-04-03",
+     "seats_left": 2
+    },
+    {
+     "date": "2027-05-08",
+     "seats_left": 6
+    },
+    {
+     "date": "2027-10-09",
+     "seats_left": 12
+    },
+    {
+     "date": "2027-11-06",
+     "seats_left": 0
+    }
+   ]
+  },
+  {
+   "package_id": "PKG-JP-02",
+   "country": "Japan",
+   "name": "Hokkaido Snow & Onsen",
+   "places": "Sapporo, Niseko, Otaru",
+   "nights": 7,
+   "price_per_person_usd": 3450,
+   "includes": "hotels, daily breakfast, listed tours, airport transfers; international flights not included",
+   "departures": [
+    {
+     "date": "2027-01-16",
+     "seats_left": 0
+    },
+    {
+     "date": "2027-02-06",
+     "seats_left": 8
+    },
+    {
+     "date": "2027-02-20",
+     "seats_left": 0
+    }
+   ]
+  },
+  {
+   "package_id": "PKG-UK-01",
+   "country": "United Kingdom",
+   "name": "London & the Cotswolds",
+   "places": "London, Oxford, Cotswolds",
+   "nights": 7,
+   "price_per_person_usd": 2390,
+   "includes": "hotels, daily breakfast, listed tours, airport transfers; international flights not included",
+   "departures": [
+    {
+     "date": "2027-04-17",
+     "seats_left": 4
+    },
+    {
+     "date": "2027-05-15",
+     "seats_left": 8
+    },
+    {
+     "date": "2027-06-12",
+     "seats_left": 0
+    },
+    {
+     "date": "2027-09-11",
+     "seats_left": 8
+    }
+   ]
+  },
+  {
+   "package_id": "PKG-UK-02",
+   "country": "United Kingdom",
+   "name": "Scottish Highlands by Rail",
+   "places": "Edinburgh, Inverness, Isle of Skye",
+   "nights": 9,
+   "price_per_person_usd": 3180,
+   "includes": "hotels, daily breakfast, listed tours, airport transfers; international flights not included",
+   "departures": [
+    {
+     "date": "2027-05-22",
+     "seats_left": 2
+    },
+    {
+     "date": "2027-06-19",
+     "seats_left": 0
+    },
+    {
+     "date": "2027-08-14",
+     "seats_left": 0
+    }
+   ]
+  },
+  {
+   "package_id": "PKG-IT-01",
+   "country": "Italy",
+   "name": "Rome, Florence & Venice",
+   "places": "Rome, Florence, Venice",
+   "nights": 9,
+   "price_per_person_usd": 2750,
+   "includes": "hotels, daily breakfast, listed tours, airport transfers; international flights not included",
+   "departures": [
+    {
+     "date": "2027-04-10",
+     "seats_left": 6
+    },
+    {
+     "date": "2027-05-01",
+     "seats_left": 6
+    },
+    {
+     "date": "2027-05-22",
+     "seats_left": 0
+    },
+    {
+     "date": "2027-09-18",
+     "seats_left": 2
+    },
+    {
+     "date": "2027-10-02",
+     "seats_left": 0
+    }
+   ]
+  },
+  {
+   "package_id": "PKG-IT-02",
+   "country": "Italy",
+   "name": "Amalfi Coast Slow Stay",
+   "places": "Sorrento, Positano, Capri",
+   "nights": 7,
+   "price_per_person_usd": 3290,
+   "includes": "hotels, daily breakfast, listed tours, airport transfers; international flights not included",
+   "departures": [
+    {
+     "date": "2027-05-15",
+     "seats_left": 8
+    },
+    {
+     "date": "2027-06-05",
+     "seats_left": 6
+    },
+    {
+     "date": "2027-09-04",
+     "seats_left": 0
+    }
+   ]
+  },
+  {
+   "package_id": "PKG-FR-01",
+   "country": "France",
+   "name": "Paris & Normandy",
+   "places": "Paris, Bayeux, Mont-Saint-Michel",
+   "nights": 7,
+   "price_per_person_usd": 2490,
+   "includes": "hotels, daily breakfast, listed tours, airport transfers; international flights not included",
+   "departures": [
+    {
+     "date": "2027-04-24",
+     "seats_left": 8
+    },
+    {
+     "date": "2027-05-29",
+     "seats_left": 0
+    },
+    {
+     "date": "2027-09-25",
+     "seats_left": 2
+    }
+   ]
+  },
+  {
+   "package_id": "PKG-ES-01",
+   "country": "Spain",
+   "name": "Andalusia Road Trip",
+   "places": "Seville, Granada, Malaga",
+   "nights": 8,
+   "price_per_person_usd": 2190,
+   "includes": "hotels, daily breakfast, listed tours, airport transfers; international flights not included",
+   "departures": [
+    {
+     "date": "2027-03-27",
+     "seats_left": 12
+    },
+    {
+     "date": "2027-04-17",
+     "seats_left": 12
+    },
+    {
+     "date": "2027-10-16",
+     "seats_left": 8
+    }
+   ]
+  },
+  {
+   "package_id": "PKG-IN-01",
+   "country": "India",
+   "name": "Golden Triangle Classic",
+   "places": "Delhi, Agra, Jaipur",
+   "nights": 7,
+   "price_per_person_usd": 1690,
+   "includes": "hotels, daily breakfast, listed tours, airport transfers; international flights not included",
+   "departures": [
+    {
+     "date": "2027-01-23",
+     "seats_left": 0
+    },
+    {
+     "date": "2027-02-13",
+     "seats_left": 8
+    },
+    {
+     "date": "2027-03-06",
+     "seats_left": 8
+    },
+    {
+     "date": "2027-10-23",
+     "seats_left": 6
+    },
+    {
+     "date": "2027-11-13",
+     "seats_left": 0
+    }
+   ]
+  },
+  {
+   "package_id": "PKG-IN-02",
+   "country": "India",
+   "name": "Kerala Backwaters & Spice Hills",
+   "places": "Kochi, Munnar, Alleppey",
+   "nights": 8,
+   "price_per_person_usd": 1890,
+   "includes": "hotels, daily breakfast, listed tours, airport transfers; international flights not included",
+   "departures": [
+    {
+     "date": "2027-01-09",
+     "seats_left": 2
+    },
+    {
+     "date": "2027-02-06",
+     "seats_left": 0
+    },
+    {
+     "date": "2027-12-04",
+     "seats_left": 8
+    }
+   ]
+  },
+  {
+   "package_id": "PKG-AU-01",
+   "country": "Australia",
+   "name": "Sydney & Great Barrier Reef",
+   "places": "Sydney, Cairns, Port Douglas",
+   "nights": 10,
+   "price_per_person_usd": 4290,
+   "includes": "hotels, daily breakfast, listed tours, airport transfers; international flights not included",
+   "departures": [
+    {
+     "date": "2027-03-13",
+     "seats_left": 2
+    },
+    {
+     "date": "2027-04-10",
+     "seats_left": 4
+    },
+    {
+     "date": "2027-09-18",
+     "seats_left": 6
+    },
+    {
+     "date": "2027-10-16",
+     "seats_left": 2
+    }
+   ]
+  },
+  {
+   "package_id": "PKG-AU-02",
+   "country": "Australia",
+   "name": "Melbourne & Great Ocean Road",
+   "places": "Melbourne, Lorne, Twelve Apostles",
+   "nights": 7,
+   "price_per_person_usd": 3190,
+   "includes": "hotels, daily breakfast, listed tours, airport transfers; international flights not included",
+   "departures": [
+    {
+     "date": "2027-03-06",
+     "seats_left": 8
+    },
+    {
+     "date": "2027-04-24",
+     "seats_left": 0
+    },
+    {
+     "date": "2027-11-06",
+     "seats_left": 8
+    }
+   ]
+  }
+ ],
+ "bookings": [
+  {
+   "booking_ref": "HP-24017",
+   "last_name": "Rivera",
+   "package_id": "PKG-IT-01",
+   "departure_date": "2027-05-01",
+   "travellers": 2,
+   "status": "confirmed",
+   "deposit_paid": true,
+   "balance_due": "2027-03-02",
+   "balance_paid": false,
+   "documents": "E-tickets and vouchers are sent about 14 days before departure."
+  },
+  {
+   "booking_ref": "HP-24022",
+   "last_name": "Chen",
+   "package_id": "PKG-JP-01",
+   "departure_date": "2027-04-03",
+   "travellers": 3,
+   "status": "confirmed",
+   "deposit_paid": true,
+   "balance_due": "2027-02-02",
+   "balance_paid": true,
+   "documents": "E-tickets and vouchers are sent about 14 days before departure."
+  },
+  {
+   "booking_ref": "HP-24031",
+   "last_name": "Okafor",
+   "package_id": "PKG-IN-01",
+   "departure_date": "2027-01-23",
+   "travellers": 2,
+   "status": "awaiting balance",
+   "deposit_paid": true,
+   "balance_due": "2026-11-24",
+   "balance_paid": false,
+   "documents": "Not sent yet."
+  },
+  {
+   "booking_ref": "HP-24040",
+   "last_name": "Novak",
+   "package_id": "PKG-AU-01",
+   "departure_date": "2027-03-13",
+   "travellers": 1,
+   "status": "cancelled by customer",
+   "deposit_paid": true,
+   "balance_due": null,
+   "balance_paid": false,
+   "documents": "None."
+  },
+  {
+   "booking_ref": "HP-24046",
+   "last_name": "Haddad",
+   "package_id": "PKG-UK-01",
+   "departure_date": "2027-04-17",
+   "travellers": 4,
+   "status": "on request (waiting for supplier to confirm)",
+   "deposit_paid": true,
+   "balance_due": "2027-02-16",
+   "balance_paid": false,
+   "documents": "Not sent yet."
+  }
+ ]
+}

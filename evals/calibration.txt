@@ -1,0 +1,27 @@
+in   0.787  Australia ETA app                                -> Australia: Cost and how to apply (Australian ETA app)
+in   0.781  How much is the UK ETA?                          -> United Kingdom: ETA cost and stay length
+in   0.746  Is ETIAS required yet?                           -> Schengen area: ETIAS: requirement for US citizens
+in   0.745  When is the balance due?                         -> Payments
+in   0.742  Do Americans need a visa for India?              -> India: Visa needed? e-Visa eligibility
+in   0.733  How long can I stay in Europe without a visa?    -> Schengen area: How long you can stay (90/180 rule)
+in   0.728  What do I need to travel to the UK?              -> United Kingdom: How to apply for an ETA
+in   0.722  How do I complain about my trip?                 -> Complaints
+in   0.718  Do I need a visa for Japan?                      -> Japan: Visa-free stay
+in   0.716  passport validity for schengen                   -> Schengen area: Passport validity
+in   0.713  Do you include travel insurance?                 -> Travel insurance
+in   0.702  What is your cancellation policy?                -> Cancellations and refunds
+in   0.690  Can I change the name on my booking?             -> Changes to a booking
+in   0.659  How much is the deposit?                         -> Making a booking
+out  0.646  What vaccines do I need for India?               -> India: Visa needed? e-Visa eligibility
+out  0.621  Do I need a visa for Thailand?                   -> Japan: Visa-free stay
+in   0.618  what are your opening hours                      -> Who we are
+out  0.605  Can I pay in bitcoin?                            -> Payments
+out  0.600  Can you book Disneyland tickets?                 -> Travel documents
+out  0.580  Can my 16 year old travel alone?                 -> Travel documents
+out  0.569  What's the tipping etiquette in Japan?           -> Japan: Visa-free stay
+out  0.567  Do you arrange pet transport?                    -> Who we are
+out  0.563  Is there wifi on the tour bus?                   -> Travel documents
+out  0.547  Do you have a loyalty program?                   -> Changes to a booking
+out  0.541  Do you sell gift cards?                          -> Payments
+
+in-domain min 0.618   out-of-domain max 0.646
